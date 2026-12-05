@@ -8,7 +8,7 @@
       "id": "aov_plus",
       "name": "AOV+",
       "tagline": "AOV\u8282\u70b9\u7ba1\u7406\u3001\u8f93\u51fa\u6587\u4ef6\u540d\u6279\u5904\u7406\u4e0e\u9009\u62e9\u6027\u6e32\u67d3\u5de5\u5177",
-      "version": "2.4.6",
+      "version": "2.4.7",
       "type": "add-on",
       "maintainer": "HAOAH",
       "license": [
@@ -18,9 +18,9 @@
       "tags": [
         "Render"
       ],
-      "archive_url": "./aov_plus-2.4.6.zip",
-      "archive_size": 55397,
-      "archive_hash": "sha256:aa1173a600f20405eeadab540ef1969825920b9211df201c47e741892f0b8c31"
+      "archive_url": "./aov_plus-2.4.7.zip",
+      "archive_size": 56696,
+      "archive_hash": "sha256:b2dab3e444cf7473588146835d5e418cec24cc1f4b568047b84578739e2192b2"
     },
     {
       "schema_version": "1.0.0",
