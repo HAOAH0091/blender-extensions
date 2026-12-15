@@ -66,7 +66,7 @@
       "id": "compify",
       "name": "Compify",
       "tagline": "Camera projection UV adjustment for 3D compositing",
-      "version": "3.3.1",
+      "version": "3.4.0",
       "type": "add-on",
       "maintainer": "Nathan Vegdahl, Ian Hubert",
       "license": [
@@ -76,9 +76,9 @@
       "tags": [
         "Compositing"
       ],
-      "archive_url": "./compify-3.3.1.zip",
-      "archive_size": 318862,
-      "archive_hash": "sha256:6fa72a7025f60d71324bb61da983a3711321b5bf3a73d46695d73d25144842c4"
+      "archive_url": "./compify-3.4.0.zip",
+      "archive_size": 330149,
+      "archive_hash": "sha256:6de6a5d8fa807e675bbdeb3b353a92ecf74d294c3fa9909e4064670c544ada91"
     },
     {
       "schema_version": "1.0.0",
@@ -141,8 +141,8 @@
       "schema_version": "1.0.0",
       "id": "psd_layer_importer_plus",
       "name": "PSD Layer Importer PLUS",
-      "tagline": "View3D > Sidebar > PSD\u56fe\u5c42\u5bfc\u5165\u5de5\u5177\u3002\u652f\u6301\u5bfc\u5165PSD\u56fe\u5c42\u4e3aBlender\u5bf9\u8c61\uff0c\u5237\u65b0\u56fe\u5c42\uff0c\u66f4\u6539\u6587\u4ef6\u8def\u5f84\uff0c\u4ee5\u53ca\u5207\u6362\u6df7\u5408\u6a21\u5f0f\u3002",
-      "version": "3.12.6",
+      "tagline": "View3D > Sidebar > PSD\u56fe\u5c42\u5bfc\u5165\u5de5\u5177\u3002\u652f\u6301\u5bfc\u5165PSD\u56fe\u5c42\u4e3aBlender\u5bf9\u8c61\uff0c\u5237\u65b0\u56fe\u5c42\uff0c\u66f4\u6539\u6587\u4ef6\u8def\u5f84\uff0c\u4ee5\u53ca\u5207",
+      "version": "3.14.0",
       "type": "add-on",
       "maintainer": "HAOAH (toukou0091@gmail.com)",
       "license": [
@@ -152,16 +152,16 @@
       "tags": [
         "Import-Export"
       ],
-      "archive_url": "./psd_layer_importer_plus-3.12.6.zip",
-      "archive_size": 235685,
-      "archive_hash": "sha256:667a128e47a7952ab699120cc9399822562ccd4368b24f92e80513c4a9a5544a"
+      "archive_url": "./psd_layer_importer_plus-3.14.0.zip",
+      "archive_size": 197468,
+      "archive_hash": "sha256:95aa0b810a3ae971beeb401aa11128a19d46517b2a764dfcf60483537dd878ea"
     },
     {
       "schema_version": "1.0.0",
       "id": "RealTimeMotionPath",
       "name": "RealTimeMotionPath",
       "tagline": "Display and edit motion paths in real time in the 3D Viewport",
-      "version": "1.6.3",
+      "version": "1.9.2",
       "type": "add-on",
       "maintainer": "HAOAH",
       "license": [
@@ -171,9 +171,9 @@
       "tags": [
         "Animation"
       ],
-      "archive_url": "./RealTimeMotionPath-1.6.3.zip",
-      "archive_size": 416091,
-      "archive_hash": "sha256:ce72a2b58ddb3e6a7171673b6018c626b8947ca6a50e0ec29acaf0b119506740"
+      "archive_url": "./RealTimeMotionPath-1.9.2.zip",
+      "archive_size": 422946,
+      "archive_hash": "sha256:4c2b4cd264518e869037b51a46c0ab2680aeb12e47af9b72ad9c7e2539122800"
     },
     {
       "schema_version": "1.0.0",
