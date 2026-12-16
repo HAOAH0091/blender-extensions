@@ -161,7 +161,7 @@
       "id": "RealTimeMotionPath",
       "name": "RealTimeMotionPath",
       "tagline": "Display and edit motion paths in real time in the 3D Viewport",
-      "version": "1.9.2",
+      "version": "1.9.3",
       "type": "add-on",
       "maintainer": "HAOAH",
       "license": [
@@ -171,9 +171,9 @@
       "tags": [
         "Animation"
       ],
-      "archive_url": "./RealTimeMotionPath-1.9.2.zip",
-      "archive_size": 422946,
-      "archive_hash": "sha256:4c2b4cd264518e869037b51a46c0ab2680aeb12e47af9b72ad9c7e2539122800"
+      "archive_url": "./RealTimeMotionPath-1.9.3.zip",
+      "archive_size": 7215195,
+      "archive_hash": "sha256:d2f520afb7daf6e7963790af2657128c6caa7592d1f04c81ed173e9742995abf"
     },
     {
       "schema_version": "1.0.0",
